@@ -172,7 +172,7 @@ fun BusinessCard() {
 
         // ── Name ──
         Text(
-            text = "Ahmad Mahdeey",
+            text = "Aliyu Musa",
             fontSize = 30.sp,
             fontWeight = FontWeight.ExtraBold,
             color = TextPrimary,
@@ -197,7 +197,7 @@ fun BusinessCard() {
                 .padding(horizontal = 18.dp, vertical = 6.dp)
         ) {
             Text(
-                text = "🌐  Network Technician",
+                text = "🌐  Machine learning engineer ",
                 fontSize = 14.sp,
                 fontWeight = FontWeight.SemiBold,
                 color = Cyan,
@@ -224,15 +224,15 @@ fun BusinessCard() {
         // ── Contact rows ──
         ContactRow(icon = "📞", label = "Phone",   value = "+234 800 000 0000")
         Spacer(Modifier.height(16.dp))
-        ContactRow(icon = "📧", label = "Email",   value = "ahmad@example.com")
+        ContactRow(icon = "📧", label = "Email",   value = "sajjad@example.com")
         Spacer(Modifier.height(16.dp))
-        ContactRow(icon = "🌐", label = "Web",     value = "www.ahmad-networks.dev")
+        ContactRow(icon = "🌐", label = "Web",     value = "www.aliyu.dev")
 
         Spacer(Modifier.height(32.dp))
 
         // ── Footer tag ──
         Text(
-            text = "CONNECTING THE WORLD, ONE NODE AT A TIME",
+            text = "BUILDING IMPACTFUL MODELS ",
             fontSize = 9.sp,
             fontWeight = FontWeight.Bold,
             color = TextSub,
